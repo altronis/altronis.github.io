@@ -7,7 +7,7 @@ PhD candidate, Computer Science, Stony Brook University
 My research interests are logic programming, language models and knowledge authoring. In particular, I specialize in encoding rules with exceptions from regulatory text and checking programs written by language models.
 
 - jimun@cs.stonybrook.edu
-- CV
+- [CV](cv.pdf)
 
 ## Publications
 
